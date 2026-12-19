@@ -12,13 +12,14 @@ export default {
     // and this site's, are that structured data may only describe what a
     // visitor can see, so keep every value here in sync with the homepage text.
     alternateName: "Theodore Brucker", // matches the theodore-brucker GitHub handle shown on the homepage
-    // Third-person form of the first sentence of the About section.
+    // Third-person form of the first sentence of the homepage intro
+    // (site/_includes/home-band.njk).
     description:
-      "Cybersecurity professional who builds and evaluates programs that identify and address risk, whether the threat is a nation-state adversary or a regulatory obligation.",
+      "CMMC Certified Assessor at A-LIGN who assesses defense contractors against NIST SP 800-171.",
     jobTitle: "Staff Consultant, CMMC",
     worksFor: { name: "A-LIGN", url: "https://www.a-lign.com/" },
     alumniOf: { name: "University of Maine", url: "https://umaine.edu/" },
-    // Names match the Education & Certifications list on the homepage.
+    // Names match the Certifications section on the homepage.
     credentials: [
       {
         name: "CISSP",
@@ -32,6 +33,12 @@ export default {
         issuer: { name: "The Cyber AB", url: "https://cyberab.org/" },
       },
       {
+        name: "CMMC Certified Assessor (CCA)",
+        category: "certification",
+        issuer: { name: "ISACA", url: "https://www.isaca.org/" },
+        url: "https://www.credly.com/badges/82f3e258-e6df-42f9-9165-f2ecc875f341/public_url",
+      },
+      {
         name: "CompTIA Security+",
         category: "certification",
         issuer: { name: "CompTIA", url: "https://www.comptia.org/" },
@@ -43,7 +50,7 @@ export default {
         issuer: "alumniOf",
       },
     ],
-    // Each topic appears on the homepage in the About, Experience, or Projects text.
+    // Each topic appears in the homepage intro, Work, or Projects text.
     knowsAbout: [
       "CMMC",
       "NIST SP 800-171",
@@ -53,9 +60,8 @@ export default {
       "Incident response",
       "Security operations",
       "Risk Management Framework (RMF)",
-      "Governance, risk, and compliance (GRC)",
     ],
-    // Portrait shown in the About section; 800 x 1200, metadata stripped.
+    // Portrait shown in the homepage header; 800 x 1200, metadata stripped.
     image: { src: "/images/theo-brucker-800.jpg", width: 800, height: 1200 },
   },
 
@@ -73,7 +79,7 @@ export default {
   // Opening paragraph of /llms.txt and /llms-full.txt. Every fact in it is stated
   // on the homepage; update both together.
   profileSummary:
-    "Theo Brucker is a cybersecurity professional who builds and assesses security programs. He holds the CISSP, CMMC Certified Professional (CCP), and CompTIA Security+ certifications and a B.S. in Computer Science from the University of Maine. Since July 2026 he has been a Staff Consultant on the CMMC practice at A-LIGN, where he runs CMMC readiness assessments and CMMC Level 2 assessments against NIST SP 800-171. Before that he was the ISSM at a defense manufacturer, where he built the cybersecurity program, carried a CMMC Level 2 effort from gap assessment through C3PAO engagement, and hardened classified systems under DCSA oversight and NIST SP 800-53. Earlier he spent three years as a SOC analyst at a managed security service provider, handling incident response across roughly 100 client environments.",
+    "Theo Brucker is a cybersecurity professional who builds and assesses security programs. He holds the CISSP, CMMC Certified Assessor (CCA), CMMC Certified Professional (CCP), and CompTIA Security+ certifications and a B.S. in Computer Science from the University of Maine. Since July 2026 he has been a Staff Consultant on the CMMC practice at A-LIGN, where he runs CMMC readiness assessments and CMMC Level 2 assessments against NIST SP 800-171. Before that he was the ISSM at a defense manufacturer, where he built the cybersecurity program, carried a CMMC Level 2 effort from gap assessment through C3PAO engagement, and hardened classified systems under DCSA oversight and NIST SP 800-53. Earlier he spent three years as a SOC analyst at a managed security service provider, handling incident response across roughly 100 client environments.",
   // Rendered in the footer of every page and at the end of every post.
   disclaimer:
     "The views and opinions expressed on this site are my own. They do not represent the views, positions, or opinions of any current or former employer, client, or affiliated organization. Nothing here is written on behalf of anyone but me, and no content is derived from confidential or client-specific information.",
